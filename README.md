@@ -5,36 +5,37 @@
 <h1 align="center">👋 Olá! Eu sou Maycon Gabriel</h1>
 
 <p align="center">
-🎓 Estudante de Análise e Desenvolvimento de Sistemas | 💻 Desenvolvedor em formação
-🚀 Aprendendo programação e desenvolvimento de sistemas  
-☕ Café, código e alguns bugs no caminho...
-</p> 
+  🎓 Estudante de Análise e Desenvolvimento de Sistemas | 💻 Desenvolvedor em formação
+  🚀 Aprendendo programação e desenvolvimento de sistemas
+  ☕ Café, código e alguns bugs no caminho...
+</p>
 
 ## 🧑‍💻 Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, atualmente
-desenvolvendo meus conhecimentos em programação, lógica e desenvolvimento
-de sistemas.
+Sou estudante de Análise e Desenvolvimento de Sistemas, atualmente desenvolvendo meus conhecimentos em programação, lógica e desenvolvimento de sistemas.
 
-Tenho interesse em aprender novas tecnologias e transformar os
-conhecimentos adquiridos na faculdade em projetos práticos.
+Tenho interesse em aprender novas tecnologias e transformar os conhecimentos adquiridos na faculdade em projetos práticos.
 
-Atualmente estou focado principalmente em **C, C++, lógica de programação,
-banco de dados e desenvolvimento de sistemas**.
+Atualmente estou focado principalmente em **C, C++, lógica de programação, banco de dados e desenvolvimento de sistemas**.
 
 ---
 
-## 🛠️ Tecnologias e conhecimentos
+## 🚀 Projetos em destaque
 
-### 💻 Programação
+- 🎮 **[Jogo-Aventura-C](https://github.com/maycongabrielmm32-collab/Jogo-Aventura-C)** — Jogo de aventura 2D em C com raylib, trabalho prático final de Linguagens de Programação no IFTM.
+- ❌⭕ **[Jogo-Da-Velha](https://github.com/maycongabrielmm32-collab/Jogo-Da-Velha)** — Jogo da velha desenvolvido em Portugol como projeto de lógica de programação.
+- 📚 **[Atividades-em-C](https://github.com/maycongabrielmm32-collab/Atividades-em-C)** — Exercícios e estudos de programação em C do curso de ADS.
+- 🌐 **[FunCtionDevSite](https://github.com/WallacexSantos/FunCtionDevSite)** — Site em HTML, CSS e JavaScript no qual sou colaborador.
+
+---
+
+## 🛠️ Tecnologias
+
+### 💻 Linguagens
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-
-### 🗄️ Banco de Dados
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### 🔧 Ferramentas
 
@@ -50,14 +51,6 @@ banco de dados e desenvolvimento de sistemas**.
 - 🗄️ Banco de dados e SQL
 - 🧩 Engenharia de Software
 - 📊 Algoritmos e estruturas de dados
-
----
-
-## 📊 GitHub Stats
-
-![Maycon's GitHub stats](https://github-readme-stats1-livid.vercel.app/api?username=maycongabrielmm32-collab&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats1-livid.vercel.app/api/top-langs/?username=maycongabrielmm32-collab&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -77,8 +70,10 @@ banco de dados e desenvolvimento de sistemas**.
 
 🐙 **GitHub:** [maycongabrielmm32-collab](https://github.com/maycongabrielmm32-collab)
 
+📸 **Instagram:** [@maycoolla](https://instagram.com/maycoolla)
+
 ---
 
 ⭐ Se algum dos meus projetos for útil para você, fique à vontade para explorar!
 
-**"Todo programador já começou escrevendo seu primeiro código."** 💻
+***"Todo programador já começou escrevendo seu primeiro código."*** 💻
